@@ -12,6 +12,8 @@ This module models complementary fit as a relationship between a **Worker** and 
 
 Give the person-environment (P-E) fit theory (Kristof-Brown & Guay, 2011; Muchinsky & Monahan, 1987), the ontological nature of complementary fit is the **satisfaction of expectations**.
 
+![complementary fit](https://github.com/LuotongCheng/ROJM-ontology/blob/main/OntoUML_diagram/complementary%20fit.png)
+
 ## Core Entities
 
 ### Worker
