@@ -1,6 +1,6 @@
 # Supplementary Fit Module
 
-This module models supplementary fit as a **comparative relationship** between a Worker and a Work Environment Actor (see [Agent Classification](https://github.com/LuotongCheng/ROJM-ontology/wiki/_new?wiki%5Bname%5D=Agent_Classification)).
+This module models supplementary fit as a **comparative relationship** between a Worker and a Work Environment Actor (see [Agent Classification](https://github.com/LuotongCheng/ROJM-ontology/blob/main/OntoUML_diagram/agent%20classification%20.png)).
 
 In contrast to complementary fit (which is grounded in expectation satisfaction), supplementary fit holds when the Worker and the Work Environment Actor are **similar with respect to relevant aspects**, such as: **Values**, **Interests**, and **Personality Traits**. 
 
