@@ -74,3 +74,6 @@ Each Comparable Quality has a **quale**, representing its value.
 - A **quale** represents the value of a **Comparable Quality**.
 - May be modeled as a position or region in a conceptual space.
 - Similarity holds in virtue of the closeness of qualia in that space.
+
+## References
+Guarino N, Sales TP, Guizzardi G. Reification and truthmaking patterns. In: Trujillo JC, Davis KC, Du X, Li Z, Ling TW, Li G, Lee ML, editors. Conceptual modeling. Lecture Notes in Computer Science. Vol 11157. Cham (CH): Springer; 2018. p. 151-165. doi:10.1007/978-3-030-00847-5_13
