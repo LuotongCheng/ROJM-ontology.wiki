@@ -1,4 +1,4 @@
-This module models complementary fit as a relationship between a **Worker** and a **Work Environment Actor** (see [Agent Classification](https://github.com/LuotongCheng/ROJM-ontology/wiki/_new?wiki%5Bname%5D=Agent_Classification)).
+This module models complementary fit as a relationship between a **Worker** and a **Work Environment Actor** (see [Agent Classification](https://github.com/LuotongCheng/ROJM-ontology/blob/main/OntoUML_diagram/agent%20classification%20.png)).
 
 **Complementary fit** occurs when one party provides what the other **expects**. In this ontology:
 
