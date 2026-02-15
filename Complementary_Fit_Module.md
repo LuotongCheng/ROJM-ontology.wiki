@@ -38,7 +38,7 @@ This design reflects the multi-level nature of the work environment in P–E fit
 - Serves as the **truthmaker** for the claim that complementary fit holds.
 - Grounded in one **Fulfilled Expectation** of either party.
 
-**Complementary fit** is classified as an **external descriptive relationship**, since it depends on descriptive aspects (Expectations) that `inhere in` its relata and `depend on` external entities.
+**Complementary fit** is classified as an **external descriptive relationship**, since it depends on descriptive aspects (Expectations) that `inhere in` its relata and `depend on` external entities (Guarino et al., 2018).
 
 ### Expectation
 
@@ -88,6 +88,8 @@ A situation in which the **propositional content** of an **Expectation** `is sat
 - Captures the extent of deviation from satisfaction conditions.
 
 ## References 
+Guarino N, Sales TP, Guizzardi G. Reification and truthmaking patterns. In: Trujillo JC, Davis KC, Du X, Li Z, Ling TW, Li G, Lee ML, editors. Conceptual modeling. Lecture Notes in Computer Science. Vol 11157. Cham (CH): Springer; 2018. p. 151-165. doi:10.1007/978-3-030-00847-5_13
+
 Kristof-Brown A, Guay RP. Person–environment fit. In: Zedeck S, editor. APA handbook of industrial and organizational psychology. Vol 3: Maintaining, expanding, and contracting the organization. Washington (DC): American Psychological Association; 2011. p. 3-50. doi:10.1037/12171-001
 
 Muchinsky PM, Monahan CJ. What is person-environment congruence? Supplementary versus complementary models of fit. J Vocat Behav. 1987;31(3):268-277. doi:10.1016/0001-8791(87)90043-1 
