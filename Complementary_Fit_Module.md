@@ -1,95 +1,19 @@
-This module models complementary fit as a relationship between a **Worker** and a **Work Environment Actor** (see [Agent Classification](https://github.com/LuotongCheng/ROJM-ontology/blob/main/OntoUML_diagram/agent%20classification%20.png)).
+![complementary_fit_module](https://github.com/LuotongCheng/ROJM-ontology/blob/main/OntoUML%20diagrams/complementary_fit_module.png)
 
-**Complementary fit** occurs when one party provides what the other **expects**. In this ontology:
+**Complementary Fit**: A relation between a worker and a work-environment actor in which an expectation borne by one actor is assessed against a corresponding fulfilment capacity borne by the other actor. Complementary Fit is modelled as a «relator» to reify each expectation–capacity relation as a first-class entity with its own properties. The relator provides an explanation of the complementary-fit relation by identifying the actors involved and the expectation–capacity pair that grounds the fit. It thereby makes explicit who expects what from whom and the extent to which the expectation is fulfilled. It serves as the truthmaker for the claim that a particular worker stands in a complementary-fit relation with a particular work-environment actor.
 
-- The work environment satisfies the worker’s **needs**, or
-- The worker satisfies the work environment actor’s **demands**.
+**Complementary Fit Actor**: An agent that participates in a particular complementary-fit relation, either by bearing an expectation or by bearing the corresponding capacity to fulfil it. It is modelled as a «roleMixin» because the role may be assumed by agents of different kinds, including persons, teams, and organizations.
 
-**Complementary fit** is specialized into:
+**C-F Worker**: A worker considered as the focal person in a complementary-fit relation. C-F Worker is modelled as a «role» because it is a contingent specialization of Worker. 
 
-- **Needs–Supplies Fit**
-- **Abilities–Demands Fit**
+**C-F Environment Actor**: A work-environment actor that serves as the environmental counterpart of a worker in a particular complementary-fit relation. It is modelled as a «roleMixin» because the role can be assumed by agents of different kinds, such as a person, team, or organization.
 
-Give the person-environment (P-E) fit theory (Kristof-Brown & Guay, 2011; Muchinsky & Monahan, 1987), the ontological nature of complementary fit is the **satisfaction of expectations**.
+**Expectation**: An intentional mode borne by an agent that represents a desired, required, or anticipated state of affairs whose realization depends on a counterpart actor. Expectation is modelled as an extrinsic mode because it inheres in one actor but also depends on another actor who may satisfy or fail to satisfy it. Expectation is modelled as a «category» of extrinsic modes because it groups different kinds of expectations (e.g., needs, demands).
 
-![complementary fit](https://github.com/LuotongCheng/ROJM-ontology/blob/main/OntoUML_diagram/complementary%20fit.png)
+**Fulfilment Capacity**: A disposition borne by an agent that represents the agent’s potential to satisfy an expectation held by a counterpart actor. It is an extrinsic mode because it inheres in the actor that may provide what is expected, but it is externally dependent on the actor bearing the corresponding expectation. Fulfilment Capacity is modelled as a «category» because the potential to fulfil an expectation may be realized through different characteristics. 
 
-## Core Entities
+**Expectation Priority**: A quality of an expectation that represents its relative importance, necessity, or normative force for the actor that bears it. A highly important expectation borne by a worker may be interpreted as a need, while an obligatory expectation borne by an employer may be interpreted as a demand. Expectation Priority is modelled as a «quality» because it is a measurable characteristic that inheres in an expectation.
 
-### Worker
-- Modeled as a **role** played by a **Person**.
-- `Involved` in **complementary fit** relations.
-- May have needs or be subject to demands.
+**Fulfilment Degree**: A quality of an expectation that represents the extent to which the expectation is satisfied by the corresponding fulfilment capacity of the counterpart actor. Fulfilment Degree allows complementary fit to be represented as a matter of degree rather than only as a binary condition. It is modelled as a «quality» inhering in the Expectation because it is measurable and characterizes the satisfaction state of that an expectation.
 
-### Work Environment Actor
-- Modeled as a **role mixin**.
-- `Involved` in **complementary fit** relations.
-- Can be instantiated by:
-  - A **Collective Agent** (e.g., organization, team)
-  - A **Person** (e.g., supervisor, colleague, team member)
-  - May also be an **Employer**, instantiated by either a collective entity or a person.
-
-This design reflects the multi-level nature of the work environment in P–E fit theory.
-
-### Complementary Fit
-
-- Modeled as a **relator**.
-- `Mediates` between one **Worker** and one **Work Environment Actor**.
-- Serves as the **truthmaker** for the claim that complementary fit holds.
-- Grounded in one **Fulfilled Expectation** of either party.
-
-**Complementary fit** is classified as an **external descriptive relationship**, since it depends on descriptive aspects (Expectations) that `inhere in` its relata and `depend on` external entities (Guarino et al., 2018).
-
-### Expectation
-
-An **Expectation** represents an agent’s normative or anticipatory stance toward a state of affairs.
-
-- Modeled as an **Extrinsic Mode**
-- `Inheres in` an **Agent**
-- Has **propositional content** referring to a state of affairs (situation)
-- Is `externally dependent on` a **Satisfier**
-
-Expectations may represent: Needs, demands, or other normative or anticipatory intentional state
-
-### Expectation Content
-- Abstract propositional content describing what is expected.
-- May or may not `be satisfied` in reality.
-
-### Expectation Strength
-- A **quality** inhering in an **Expectation**.
-- Indicates normative or anticipatory force (e.g., necessary, mandatory, optional).
-
-### Satisfier
-- A **role mixin** played by an **Entity**.
-- Referred in the propositional content.
-- `Stands in` an `expectation fulfillment` situation 
-
-### Entity
-- Modeled as a **mixin**.
-- May be rigid (e.g., objects, aspects) or anti-rigid (e.g., roles, phases).
-
-## Fulfillment and Phases
-
-Expectation satisfaction is represented through **situations** and **phases**.
-
-### Fulfillment Situation
-A situation in which the **propositional content** of an **Expectation** `is satisfied`.
-
-### Fulfilled Expectation
-- A **phase** of an **Expectation** in which satisfaction holds.
-- Grounds a **Complementary Fit** relator.
-
-### Unfulfilled Expectation
-- A **phase** in which satisfaction does not obtain.
-- Characterized by an **Unfulfillment Degree**.
-
-### Unfulfillment Degree
-- A **quality** `inhering in` an **Unfulfilled Expectation**.
-- Captures the extent of deviation from satisfaction conditions.
-
-## References 
-Guarino N, Sales TP, Guizzardi G. Reification and truthmaking patterns. In: Trujillo JC, Davis KC, Du X, Li Z, Ling TW, Li G, Lee ML, editors. Conceptual modeling. Lecture Notes in Computer Science. Vol 11157. Cham (CH): Springer; 2018. p. 151-165. doi:10.1007/978-3-030-00847-5_13
-
-Kristof-Brown A, Guay RP. Person–environment fit. In: Zedeck S, editor. APA handbook of industrial and organizational psychology. Vol 3: Maintaining, expanding, and contracting the organization. Washington (DC): American Psychological Association; 2011. p. 3-50. doi:10.1037/12171-001
-
-Muchinsky PM, Monahan CJ. What is person-environment congruence? Supplementary versus complementary models of fit. J Vocat Behav. 1987;31(3):268-277. doi:10.1016/0001-8791(87)90043-1 
+**_Counterpart of_**: A relation connecting an expectation to the fulfilment capacity that has the potential to satisfy that expectation. This relation makes explicit which capacity is relevant to which expectation. 
