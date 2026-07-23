@@ -2,11 +2,11 @@
 
 **Agent**: An entity capable of bearing intentional moments, such as beliefs, desires, intentions, and commitments, and of performing intentional actions directed toward goals. Agent is modelled as a «category» because it captures an essential characteristic shared by entities with different identity principles, including persons, organizations, and teams. Agent is aligned with Agent in UFO-C.
 
-**Person**: An individual human agent. Person is modelled as a «kind», and therefore as a functional complex, because a person is a whole whose constituent parts (e.g., organs) perform differentiated functions that jointly contribute to the person’s functioning.
+**Person**: An individual human, a physical agent. Person is modelled as a «kind», and therefore as a functional complex, because a person is a whole whose constituent parts (e.g., organs) perform differentiated functions that jointly contribute to the person’s functioning.
 
 **Organization**: An institutional social agent composed of persons, teams, and other organizational units that perform differentiated and coordinated contributions toward shared organizational goals. Organization is modelled as a «kind», and therefore as a functional complex, because its constituents may occupy different organizational roles, perform different tasks, and contribute in complementary ways to the organization’s goals.
 
-**Team**: A social agent composed of persons who coordinate differentiated and complementary contributions toward shared team goals. Team is modelled as a «kind», and therefore as a functional complex, because its constituent persons may perform different tasks and contribute in complementary ways to the team’s goals. 
+**Team**: An institutional  social agent composed of persons who coordinate differentiated and complementary contributions toward shared team goals. Team is modelled as a «kind», and therefore as a functional complex, because its constituent persons may perform different tasks and contribute in complementary ways to the team’s goals. 
 
 **Work Environment Actor**: An agent that serves as the environmental referent in the assessment of a focal worker’s person–environment fit. It is modelled as a «roleMixin» because constituting the relevant work environment is a contingent condition, specifically, an agent is a work environment actor only in relation to a particular worker and fit context. This role can be assumed by entities of different kinds, including persons (e.g., supervisor, colleague), teams, and organizations, which have different identity principles.
 
